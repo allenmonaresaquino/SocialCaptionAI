@@ -1,11 +1,27 @@
-<div align="center">
+# SocialCaption AI Deployment on Vercel
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This project is ready to be deployed on Vercel as a Single Page Application (SPA).
 
-  <h1>Built with AI Studio</h2>
+## Deployment Steps
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. **Connect to Vercel:**
+   - Push your code to a GitHub, GitLab, or Bitbucket repository.
+   - Import the project into Vercel.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+2. **Configure Environment Variables:**
+   - In the Vercel project settings, add the following environment variable:
+     - `GEMINI_API_KEY`: Your Google Gemini API key.
 
-</div>
+3. **Build Settings:**
+   - **Framework Preset:** Vite
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+   - **Install Command:** `npm install`
+
+## Routing
+
+The project includes a `vercel.json` file that handles SPA routing, ensuring that all requests are redirected to `index.html` so that React Router (if used) can handle navigation.
+
+## Environment Variables
+
+Note that in Vite, environment variables are typically prefixed with `VITE_` to be exposed to the client. However, this project's `vite.config.ts` is configured to inject `GEMINI_API_KEY` into the client bundle at build time, so you can use the name `GEMINI_API_KEY` in Vercel's environment variable settings.

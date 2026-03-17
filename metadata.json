@@ -1,0 +1,5 @@
+{
+  "name": "Social Caption AI",
+  "description": "Generate engaging social media captions for Facebook, Instagram, and TikTok using AI. Supports text inputs and image analysis.",
+  "requestFramePermissions": []
+}
